@@ -1,10 +1,10 @@
-# ros2-autonomous-rover
+# ROS 2 Autonomous Rover
 
 An autonomous indoor rover built on **ROS 2 Humble** using a **Raspberry Pi 4**, **RPLiDAR A1**, **Nav2**, **SLAM Toolbox**, and a custom serial motor bridge with **FastDDS Discovery Server** networking.
 
 ## Demo
 
-[![Watch the autonomous rover demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/hqdefault.jpg)](https://youtu.be/UhLhInrlAwg)
+[![Watch the autonomous rover demo](https://img.youtube.com/vi/UhLhInrlAwg/hqdefault.jpg)](https://youtu.be/UhLhInrlAwg)
 
 ## Overview
 
