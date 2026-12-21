@@ -2,6 +2,10 @@
 
 An autonomous indoor rover built on **ROS 2 Humble** using a **Raspberry Pi 4**, **RPLiDAR A1**, **Nav2**, **SLAM Toolbox**, and a custom serial motor bridge with **FastDDS Discovery Server** networking.
 
+## Demo
+
+[![Watch the autonomous rover demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/hqdefault.jpg)](https://youtu.be/UhLhInrlAwg)
+
 ## Overview
 
 This repository holds the bringup scripts, custom odometry/TF bridge, saved occupancy-grid map, and architecture notes for a differential-drive autonomous rover:
