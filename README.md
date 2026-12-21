@@ -26,7 +26,8 @@ ros2-autonomous-rover/
 │   ├── my_room_map.pgm                 # Occupancy grid image
 │   └── my_room_map.yaml                # Map resolution, origin, and thresholds
 ├── firmware/
-│   └── arduino_motor_controller/       # Add Arduino .ino sketch + pinout notes
+│   └── arduino_motor_controller
+│       └── arduino_motor_controller.ino    # Arduino .ino sketch + pinout notes
 └── docs/
     ├── tf_tree.md                      # Frame hierarchy & topic notes
     └── wiring_and_bringup.md           # Serial, power, and client setup notes
@@ -107,7 +108,6 @@ The script creates a `tmux` session named `rover` with five panes:
 - [ ] Add the Arduino motor controller `.ino` sketch (and serial protocol / baud rate notes) to `firmware/arduino_motor_controller/`.
 - [ ] Confirm `serial_motor_bridge.py` resolves its path cleanly regardless of the starting `tmux` working directory.
 - [ ] Add RViz2 screenshots or a short bringup clip under `docs/` once verified end-to-end.
-- [ ] Double-check that no local credentials, tokens, or private network details are committed.
 
 ## License
 
