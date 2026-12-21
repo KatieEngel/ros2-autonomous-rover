@@ -107,12 +107,6 @@ The script creates a `tmux` session named `rover` with five panes:
 4. **Static TF**: `ros2 run tf2_ros static_transform_publisher 0 0 0.1 0 0 0 base_link laser`
 5. **Nav2 Bringup**: `ros2 launch nav2_bringup bringup_launch.py use_sim_time:=False autostart:=True map:=$HOME/my_room_map.yaml`
 
-## Pending Items & Hygiene
-
-- [ ] Add the Arduino motor controller `.ino` sketch (and serial protocol / baud rate notes) to `firmware/arduino_motor_controller/`.
-- [ ] Confirm `serial_motor_bridge.py` resolves its path cleanly regardless of the starting `tmux` working directory.
-- [ ] Add RViz2 screenshots or a short bringup clip under `docs/` once verified end-to-end.
-
 ## License
 
-Add your chosen license file (for example, MIT) in `LICENSE`.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
